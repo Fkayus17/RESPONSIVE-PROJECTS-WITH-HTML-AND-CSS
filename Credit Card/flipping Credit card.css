@@ -14,8 +14,15 @@ body {
   align-items: center;
 }
 
-section {
+.container {
+  position: relative;
+  transition: 0.6s;
+  transform-style: preserve-3d;
   perspective: 1000px;
+}
+
+.container:hover {
+  transform: rotateY(180deg);
 }
 
 .front-face {
@@ -31,10 +38,6 @@ section {
   color: #fff;
   transition: 0.6s ease;
   transform-style: preserve-3d;
-}
-
-.front-face:hover {
-  transform: rotateY(180deg);
 }
 
 header,
